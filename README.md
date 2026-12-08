@@ -1,10 +1,30 @@
 # Lakshay Kumar
 
-Senior full stack developer at smartData Enterprises in Nagpur, India. I build healthcare and business software with Angular, .NET Core and SQL Server. For over 3 years I have shipped APIs and microservices, led small teams and worked closely with clients. Billing, patient monitoring and telehealth are the areas I know best.
+Senior full stack developer at smartData Enterprises in Nagpur, India. I build healthcare and business software with Angular, .NET Core and SQL Server. For over 3 years I have shipped APIs and microservices, led small teams and worked closely with clients.
+
+I code with AI every day. Claude Code writes the first draft. I plan the work, write the prompts and context, then review every diff and run the tests. I also build small tools that make life easier for developer teams.
 
 [LinkedIn](https://www.linkedin.com/in/lakshay-kumar-454264194/) · [Resume](https://lakshaykumar-dev.github.io/resume/) · [My apps](https://lakshaykumar-dev.github.io/lakshay-app-store/)
 
+## How I work with AI
+
+Anyone can get an AI to write code. The hard part is getting code you can ship.
+
+<table>
+<tr><td><b>Plan first</b></td><td>I break work into small steps and give the agent clear goals, limits and examples.</td></tr>
+<tr><td><b>Give it context</b></td><td>I write project instruction files, Claude Code skills and product requirement documents so the agent follows our architecture.</td></tr>
+<tr><td><b>Review everything</b></td><td>I read every diff, run the tests and fix what the AI gets wrong. Security, data access and performance stay my call.</td></tr>
+<tr><td><b>Ship AI features</b></td><td>I built AI call summaries with Twilio and OpenAI for a live telehealth app. I also work with RAG, embeddings and vector databases.</td></tr>
+</table>
+
 ## Tech I use
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square)
+![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-374151?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-374151?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+<br>
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET Core](https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -27,7 +47,7 @@ Domain knowledge in healthcare, revenue cycle management, HL7 and FHIR.
 <b>Senior Full Stack Developer</b> at smartData Enterprises, Nagpur<br>
 August 2022 to now
 
-I build REST APIs in .NET Core for microservices and Angular front ends for enterprise clients. I lead teams of up to five people. That means client calls, Jira tickets, pull request reviews and release planning. I also mentor junior developers. In 2024 I won the Best Engineer Microsoft Award for the Nagpur branch.
+I build REST APIs in .NET Core for microservices and Angular front ends for enterprise clients. I lead teams of up to five people. That means client calls, Jira tickets, pull request reviews and release planning. I also mentor junior developers. I use Claude Code daily for tests, scaffolding, debugging and docs, and nothing merges without my review. In 2024 I won the Best Engineer Microsoft Award for the Nagpur branch.
 
 ## Work highlights
 
@@ -50,17 +70,23 @@ I build REST APIs in .NET Core for microservices and Angular front ends for ente
 </tr>
 </table>
 
-## Side projects
+## Tools I built for developer teams
 
-I build small tools that save me time. You can use them too.
+I build these with AI help. Each one removes a small daily hassle for developers and testers.
 
 <table>
 <tr><th>Project</th><th>What it does</th><th>Stack</th></tr>
-<tr><td><a href="https://github.com/lakshaykumar-dev/SqlMarkdownRunner">SqlMarkdownRunner</a></td><td>Runs SQL on saved connections and gives you the query and results as Markdown you can paste anywhere</td><td>Blazor Server</td></tr>
-<tr><td><a href="https://github.com/lakshaykumar-dev/device-preview-extension">Device Preview</a></td><td>Shows any site as a laptop, tablet and phone side by side, with shared login and synced pages</td><td>Chrome extension</td></tr>
-<tr><td><a href="https://github.com/lakshaykumar-dev/url-bookmarker">URL Bookmarker</a></td><td>Saves pages into folders, with a bookmarks page you can search</td><td>Chrome extension</td></tr>
-<tr><td><a href="https://github.com/lakshaykumar-dev/ScreenshotHotkey">ScreenshotHotkey</a></td><td>Alt+S saves a screenshot to file and clipboard. Alt+1 records your screen to MP4</td><td>Python</td></tr>
-<tr><td><a href="https://github.com/lakshaykumar-dev/markdown-to-image">MarkSnap</a></td><td>Turns Markdown and code into high resolution images</td><td>React, Vite</td></tr>
+<tr><td><a href="https://github.com/lakshaykumar-dev/SqlMarkdownRunner">SqlMarkdownRunner</a></td><td>Run SQL on saved connections and copy the query and results as Markdown. Paste them into Jira, Teams or an AI chat so everyone sees the same data</td><td>Blazor Server</td></tr>
+<tr><td><a href="https://github.com/lakshaykumar-dev/device-preview-extension">Device Preview</a></td><td>Check any page as a laptop, tablet and phone at once, with your login on all three. One click copies a device screenshot for a bug report</td><td>Chrome extension</td></tr>
+<tr><td><a href="https://github.com/lakshaykumar-dev/ScreenshotHotkey">ScreenshotHotkey</a></td><td>Alt+S saves a screenshot to file and clipboard. Alt+1 records your screen to MP4. Bug reports take seconds</td><td>Python</td></tr>
+<tr><td><a href="https://github.com/lakshaykumar-dev/url-bookmarker">URL Bookmarker</a></td><td>Save environment links, docs and tickets into folders, with a bookmarks page you can search</td><td>Chrome extension</td></tr>
+<tr><td><a href="https://github.com/lakshaykumar-dev/markdown-to-image">MarkSnap</a></td><td>Turns Markdown and code into high resolution images for docs and demos</td><td>React, Vite</td></tr>
+</table>
+
+## Other side projects
+
+<table>
+<tr><th>Project</th><th>What it does</th><th>Stack</th></tr>
 <tr><td><a href="https://github.com/lakshaykumar-dev/YarpMicroservices">YarpMicroservices</a></td><td>An API gateway on YARP that routes requests to four .NET services</td><td>.NET 9</td></tr>
 <tr><td><a href="https://github.com/lakshaykumar-dev/hdfc-statement-preview">HDFC Statement Preview</a></td><td>Shows bank statements with daily credit, debit and spend. Everything stays in your browser</td><td>Next.js</td></tr>
 <tr><td><a href="https://github.com/lakshaykumar-dev/couple-reminder-app">Couple Reminder</a></td><td>Shared to do, grocery and date night lists that sync live between two phones</td><td>React Native, Firestore</td></tr>
@@ -75,4 +101,4 @@ I build small tools that save me time. You can use them too.
 
 ## Get in touch
 
-Working on healthcare software or .NET and Angular apps? Message me on [LinkedIn](https://www.linkedin.com/in/lakshay-kumar-454264194/).
+Working on healthcare software, .NET and Angular apps or AI assisted development? Message me on [LinkedIn](https://www.linkedin.com/in/lakshay-kumar-454264194/).
