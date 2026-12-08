@@ -63,6 +63,8 @@ August 2022 to now
 
 I build REST APIs in .NET Core for microservices and Angular front ends for enterprise clients. I lead teams of up to five people. That means client calls, Jira tickets, pull request reviews and release planning. I also mentor junior developers. I use Claude Code daily for tests, scaffolding, debugging and docs, and nothing merges without my review. In 2024 I won the Best Engineer Microsoft Award for the Nagpur branch.
 
+<img src="best-engineer-award-2024.jpg" width="240" alt="Best Engineer Microsoft award trophy from smartData Enterprises, Nagpur branch, 2024">
+
 ## Work highlights
 
 <table>
