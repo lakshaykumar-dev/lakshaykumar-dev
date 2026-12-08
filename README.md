@@ -6,6 +6,18 @@ I code with AI every day. Claude Code writes the first draft. I plan the work, w
 
 [LinkedIn](https://www.linkedin.com/in/lakshay-kumar-454264194/) · [Resume](https://lakshaykumar-dev.github.io/resume/) · [My apps](https://lakshaykumar-dev.github.io/lakshay-app-store/)
 
+## What I bring
+
+I don't follow a process just because it has always been done that way. If something slows the team down, I find a simpler way or I automate it.
+
+<table>
+<tr><td><b>Fast start</b></td><td>I have joined projects halfway through and picked them up quickly. I read the code, learn how the system works and start delivering without hand holding.</td></tr>
+<tr><td><b>Independent</b></td><td>I solve problems on my own and go to seniors with a plan, not a blank page.</td></tr>
+<tr><td><b>Automation</b></td><td>I build tools and scripts that save my team time every day.</td></tr>
+<tr><td><b>Leadership</b></td><td>I'm part of the leadership group at smartData. I share ideas in senior meetings and help shape how we train new employees and trainees.</td></tr>
+<tr><td><b>Hiring</b></td><td>I'm part of the hiring process at my company.</td></tr>
+</table>
+
 ## How I work with AI
 
 Anyone can get an AI to write code. The hard part is getting code you can ship.
