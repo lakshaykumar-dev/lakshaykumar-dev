@@ -1,6 +1,6 @@
 # Lakshay Kumar
 
-Senior full stack developer at smartData Enterprises in Nagpur, India. I build healthcare and business software with Angular, .NET Core and SQL Server. For over 3 years I have shipped APIs and microservices, led small teams and worked closely with clients.
+Senior full stack developer at smartData Enterprises in Nagpur, India. I build healthcare and business software with Angular or React, .NET Core and SQL Server. For over 3 years I have shipped APIs and microservices, led small teams and worked closely with clients.
 
 I code with AI every day. Claude Code writes the first draft. I plan the work, write the prompts and context, then review every diff and run the tests. I also build small tools that make life easier for developer teams.
 
@@ -29,6 +29,8 @@ Anyone can get an AI to write code. The hard part is getting code you can ship.
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET Core](https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
@@ -53,6 +55,11 @@ I build REST APIs in .NET Core for microservices and Angular front ends for ente
 
 <table>
 <tr><th>Project</th><th>What I did</th><th>Stack</th></tr>
+<tr>
+<td><b>EligibilityOS</b><br>current</td>
+<td>Lead developer for a team of four on a multitenant SaaS platform that helps nursing homes manage Medicaid eligibility. I own the front end, back end and database design. I talk to the client every day, demo each build, manage Jira and share every milestone release. I wrote CLAUDE.md files so AI agents follow our architecture.</td>
+<td>React 19, TypeScript, Tailwind, .NET 9, EF Core, Dapper, SQL Server</td>
+</tr>
 <tr>
 <td><b>Crystel Care CRM</b></td>
 <td>Led a team of five. Built organization level data isolation and fine grained permissions backed by Redis. Connected Xero for invoices and payroll, Microsoft Graph for documents and Twilio for SMS. Automated NDIS invoicing and scheduled jobs with Hangfire.</td>
