@@ -8,24 +8,24 @@ I code with AI every day. Claude Code writes the first draft. I plan the work, w
 
 ## What I bring
 
-I don't follow a process just because it has always been done that way. If something slows the team down, I find a simpler way or I automate it.
+I like finding better ways to work. When something slows the team down, I suggest a simpler approach or build a small tool for it.
 
 <table>
-<tr><td><b>Fast start</b></td><td>I have joined projects halfway through and picked them up quickly. I read the code, learn how the system works and start delivering without hand holding.</td></tr>
-<tr><td><b>Independent</b></td><td>I solve problems on my own and go to seniors with a plan, not a blank page.</td></tr>
-<tr><td><b>Automation</b></td><td>I build tools and scripts that save my team time every day.</td></tr>
-<tr><td><b>Leadership</b></td><td>I'm part of the leadership group at smartData. I share ideas in senior meetings and help shape how we train new employees and trainees.</td></tr>
-<tr><td><b>Hiring</b></td><td>I'm part of the hiring process at my company.</td></tr>
+<tr><td><b>Quick learner</b></td><td>I have joined projects midway. I read the code, learn how the system works and start contributing soon.</td></tr>
+<tr><td><b>Problem solver</b></td><td>I work through problems first and bring what I've tried when I ask seniors for help.</td></tr>
+<tr><td><b>Automation</b></td><td>I build small tools and scripts that save my team time.</td></tr>
+<tr><td><b>Leadership</b></td><td>I'm part of the leadership group at smartData. I share ideas in senior meetings and help train new employees and trainees.</td></tr>
+<tr><td><b>Hiring</b></td><td>I take part in interviews at my company.</td></tr>
 </table>
 
 ## How I work with AI
 
-Anyone can get an AI to write code. The hard part is getting code you can ship.
+AI helps me work faster, and I make sure the code is ready to ship.
 
 <table>
 <tr><td><b>Plan first</b></td><td>I break work into small steps and give the agent clear goals, limits and examples.</td></tr>
 <tr><td><b>Give it context</b></td><td>I write project instruction files, Claude Code skills and product requirement documents so the agent follows our architecture.</td></tr>
-<tr><td><b>Review everything</b></td><td>I read every diff, run the tests and fix what the AI gets wrong. Security, data access and performance stay my call.</td></tr>
+<tr><td><b>Review the output</b></td><td>I read every diff, run the tests and fix what the AI gets wrong. I check security, data access and performance myself.</td></tr>
 <tr><td><b>Ship AI features</b></td><td>I built AI call summaries with Twilio and OpenAI for a live telehealth app. I also work with RAG, embeddings and vector databases.</td></tr>
 </table>
 
@@ -61,7 +61,7 @@ Domain knowledge in healthcare, revenue cycle management, HL7 and FHIR.
 <b>Senior Full Stack Developer</b> at smartData Enterprises, Nagpur<br>
 August 2022 to now
 
-I build REST APIs in .NET Core for microservices and Angular front ends for enterprise clients. I lead teams of up to five people. That means client calls, Jira tickets, pull request reviews and release planning. I also mentor junior developers. I use Claude Code daily for tests, scaffolding, debugging and docs, and nothing merges without my review. In 2024 I won the Best Engineer Microsoft Award for the Nagpur branch.
+I build REST APIs in .NET Core for microservices and Angular front ends for enterprise clients. I lead teams of up to five people. That means client calls, Jira tickets, pull request reviews and release planning. I also mentor junior developers. I use Claude Code daily for tests, scaffolding, debugging and docs, and I review every change before it merges. In 2024 I won the Best Engineer Microsoft Award for the Nagpur branch.
 
 <img src="best-engineer-award-2024.jpg" width="240" alt="Best Engineer Microsoft award trophy from smartData Enterprises, Nagpur branch, 2024">
 
@@ -71,7 +71,7 @@ I build REST APIs in .NET Core for microservices and Angular front ends for ente
 <tr><th>Project</th><th>What I did</th><th>Stack</th></tr>
 <tr>
 <td><b>EligibilityOS</b><br>current</td>
-<td>Lead developer for a team of four on a multitenant SaaS platform that helps nursing homes manage Medicaid eligibility. I own the front end, back end and database design. I talk to the client every day, demo each build, manage Jira and share every milestone release. I wrote CLAUDE.md files so AI agents follow our architecture.</td>
+<td>Lead developer for a team of four on a multitenant SaaS platform that helps nursing homes manage Medicaid eligibility. I handle the front end, back end and database design. I talk to the client every day, demo each build, manage Jira and share every milestone release. I wrote CLAUDE.md files so AI agents follow our architecture.</td>
 <td>React 19, TypeScript, Tailwind, .NET 9, EF Core, Dapper, SQL Server</td>
 </tr>
 <tr>
