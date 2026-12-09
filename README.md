@@ -102,6 +102,8 @@ I build these with AI help. Each one removes a small daily hassle for developers
 <tr><td><a href="https://github.com/lakshaykumar-dev/ScreenshotHotkey">ScreenshotHotkey</a></td><td>Alt+S saves a screenshot to file and clipboard. Alt+1 records your screen to MP4. Bug reports take seconds</td><td>Python</td></tr>
 <tr><td><a href="https://github.com/lakshaykumar-dev/url-bookmarker">URL Bookmarker</a></td><td>Save environment links, docs and tickets into folders, with a bookmarks page you can search</td><td>Chrome extension</td></tr>
 <tr><td><a href="https://github.com/lakshaykumar-dev/markdown-to-image">MarkSnap</a></td><td>Turns Markdown and code into high resolution images for docs and demos</td><td>React, Vite</td></tr>
+<tr><td><a href="https://github.com/lakshaykumar-dev/dev-interview-prep">.NET Interview Prep</a></td><td>Interview questions for .NET developers, from basic to advanced, in plain words. Works offline and tracks what you know. <a href="https://interview-dotnet.vercel.app/">Live site</a></td><td>Next.js</td></tr>
+<tr><td><a href="https://github.com/lakshaykumar-dev/prompt-by-lakshay">Prompt by Lakshay</a></td><td>Prompts you copy and paste into Claude so its writing sounds like a person. <a href="https://prompt-by-lakshay.vercel.app/">Live site</a></td><td>Next.js</td></tr>
 </table>
 
 ## Other side projects
