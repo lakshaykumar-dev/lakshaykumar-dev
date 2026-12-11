@@ -14,8 +14,7 @@ I like finding better ways to work. When something slows the team down, I sugges
 <tr><td><b>Quick learner</b></td><td>I have joined projects midway. I read the code, learn how the system works and start contributing soon.</td></tr>
 <tr><td><b>Problem solver</b></td><td>I work through problems first and bring what I've tried when I ask seniors for help.</td></tr>
 <tr><td><b>Automation</b></td><td>I build small tools and scripts that save my team time.</td></tr>
-<tr><td><b>Leadership</b></td><td>I'm part of the leadership group at smartData. I share ideas in senior meetings and help train new employees and trainees.</td></tr>
-<tr><td><b>Hiring</b></td><td>I take part in interviews at my company.</td></tr>
+<tr><td><b>Leadership</b></td><td>I'm a member of the leadership group at smartData. I'm sincere about my work, take full responsibility for it and follow through without needing reminders.</td></tr>
 </table>
 
 ## How I work with AI
